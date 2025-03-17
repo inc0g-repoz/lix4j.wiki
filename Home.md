@@ -1,4 +1,6 @@
+[icon]: https://raw.githubusercontent.com/inc0g-repoz/low-tier-script-engine/refs/heads/main/src/assets/icon.png
+
 [//]: # (https://github.com/orgs/community/discussions/31570)
-${{\color{darkorange}\Huge{\textsf{Welcome\ to\ the\ LTSE\ wiki!\}}}}\$
+![icon] ${{\color{black}\Huge{\textsf{LTSE\ Wiki\}}}}\$
 
 This wiki gives you information on how to use LTSE inside your projects and how to write scripts.
