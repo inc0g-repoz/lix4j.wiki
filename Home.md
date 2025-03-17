@@ -3,4 +3,4 @@
 [//]: # (https://github.com/orgs/community/discussions/31570)
 ![icon] ${{\color{black}\Huge{\textsf{LTSE\ Wiki\}}}}\$
 
-This wiki gives you information on how to use LTSE inside your projects and how to write scripts.
+This wiki gives you information on how to use LTSE inside your projects and how to write scripts in it's language.
