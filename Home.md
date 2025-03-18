@@ -5,6 +5,9 @@
 
 # ![icon] LTSE
 This wiki gives you information on how to use LTSE inside your projects and how to write scripts in it's language.
+> [!TIP]
+> Before you test out the engine, take a look at the wiki pages. They are worth reading.<br>
+> Make sure the feature you want to use is supported by the script language to avoid confusion.
 
 ### Syntax
 The language used by LTSE is designed to look similar to C-like languages, which means any script in an abstract syntax tree before it's passed to the compiler by the engine looks somewhat like the pseudocode below.
