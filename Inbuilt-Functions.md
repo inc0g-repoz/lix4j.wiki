@@ -1,3 +1,5 @@
+Unlike regular functions these are not declared in script files and are implemented in Java.
+
 Signature                   | Parameter Types    | Behavior
 ---                         | ---                | ---
 class_for_name(class)       | (String)           | Returns the class by the specified classpath.
