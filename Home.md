@@ -23,3 +23,24 @@ construct (parameter) {
 // As a statement followed by a control flow construct
 construct (parameter) operand operator operand; // chained expressions
 ```
+Most of the things are in many senses same as Java, but the LTSE language<br>
+– is not object-oriented;<br>
+– doesn't have strict typing and types next to variable declarations in general;<br>
+– uses function references instead of lambda expressions;<br>
+– dependencies are included using the keyword "import" followed by a relative filepath;<br>
+– some constructs are missing, e.g. try/catch, switch/case, etc;<br>
+– static class members can only be reflected.<br>
+
+And here is an example of how function references are used.
+```js
+function handler(value) {
+    println(handler);
+}
+
+function different_function() {
+    list.forEach(this::handler);
+
+    reference = this::handler;
+    list.forEach(reference);
+}
+```
