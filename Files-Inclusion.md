@@ -1,4 +1,4 @@
-Instead of declaring all utility functions and variables in the same file, include them into a main file one by one.
+Instead of declaring all utility functions and variables in the same file, include them into a main file one by one and only load the main file then.
 
 util.script
 ```js
