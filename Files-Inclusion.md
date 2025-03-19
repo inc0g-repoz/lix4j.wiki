@@ -1,6 +1,6 @@
 Instead of declaring all utility functions and variables in the same file, include them into a main file one by one and only load the main file then.
 
-util.script
+### util.script
 ```js
 // Reflection
 EMPTY_ARRAY_CLASSES = new_array("java.lang.Class", 0);
@@ -25,7 +25,7 @@ function broadcast(message) {
 }
 ```
 
-handlers.script
+### handlers.script
 ```js
 MAP = new_instance("java.util.HashMap", new_array("java.lang.Object", 0));
 
@@ -78,7 +78,7 @@ function onPlayerInteract(event) {
 }
 ```
 
-main.script
+### main.script
 ```js
 include "util.script";
 include "handlers.script";
