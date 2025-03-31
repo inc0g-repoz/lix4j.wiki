@@ -20,4 +20,4 @@ Operator | Type        | Behavior
 \-\-     | Unary-left  | Subtracts 1 from the operand and returns it.
 \+\+     | Unary-right | Returns the operand and adds 1 to it.
 \-\-     | Unary-right | Returns the operand and subtracts 1 from it.
-?, :     | Ternary     | Returns the 2nd operand, if the 1st operand returns true, or the 2nd operand otherwise.
+?, :     | Ternary     | Returns the 2nd operand, if the 1st operand returns true, or the 3rd operand otherwise.
