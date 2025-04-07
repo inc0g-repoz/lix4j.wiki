@@ -20,7 +20,7 @@ construct (parameter) {
 // As a statement followed by a control flow construct
 construct (parameter) operand operator operand; // chained expressions
 ```
-Most of the things are in many senses same as Java, but the LTSE language<br>
+Most of the things are in many senses same as Java, but the LIX4J language<br>
 – is not object-oriented;<br>
 – doesn't have strict typing and types next to variable declarations in general;<br>
 – uses function references instead of lambda expressions;<br>
