@@ -31,7 +31,7 @@ Most of the things are in many senses same as Java, but the LIX4J language<br>
 And here is an example of how function references are used.
 ```js
 function handler(value) {
-    println(handler);
+    println(value);
 }
 
 function different_function() {
