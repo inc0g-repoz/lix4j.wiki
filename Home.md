@@ -3,11 +3,11 @@
 [//]: # (Colors: https://github.com/orgs/community/discussions/31570)
 [//]: # (Blockquotes: [!NOTE] [!TIP] [!IMPORTANT] [!WARNING] [!CAUTION])
 
-# ![icon] LIX
-This wiki gives you information on how to use LIX inside your projects and how to write scripts in it's language.
+# ![icon] LIX4J
+This wiki gives you information on how to use LIX4J inside your projects and how to write scripts in it's language.
 
 ### Syntax
-The language used by LIX is designed to look similar to C-like languages, which means any script in an abstract syntax tree before it's passed to the compiler by the engine looks somewhat like the pseudocode below.
+The language used by LIX4J is designed to look similar to C-like languages, which means any script in an abstract syntax tree before it's passed to the compiler by the engine looks somewhat like the pseudocode below.
 ```
 // Root
 operand operator operand; // chained expressions
