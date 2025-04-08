@@ -10,13 +10,22 @@ function foo() {
 function bar() return;
 ```
 
-### if/else statements
+### if/else construct
 ```js
 if (condition1) {
     // ...
 } else if (condition2 || condition3) {
     // ...
 } else {
+    // ...
+}
+```
+
+### try/catch construct
+```js
+try {
+    // ...
+} catch (error) {
     // ...
 }
 ```
