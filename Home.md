@@ -25,7 +25,7 @@ Most of the things are in many senses same as Java, but the LIX4J language<br>
 – doesn't have strict typing and types next to variable declarations in general;<br>
 – uses function references instead of lambda expressions;<br>
 – dependencies are included using the keyword "include" followed by a relative filepath;<br>
-– some constructs are missing, e.g. try/catch, switch/case, etc;<br>
+– some constructs are missing, e.g. switch/case;<br>
 – static class members can only be reflected.<br>
 
 And here is an example of how function references are used.
