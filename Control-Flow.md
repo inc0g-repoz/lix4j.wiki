@@ -1,16 +1,33 @@
-### Blocks and statements
-All constructs may be declared followed by either blocks or statements.
+[VOID]: https://github.com/inc0g-repoz/lix4j/blob/main/src/com/github/inc0grepoz/lix4j/util/ControlFlow.java
+
+### Function Declaration
+Functions are declared without types and may return values, if needed, or [VOID].
 ```js
-// Block
 function foo() {
-    return;
+    return; // VOLD is returned
 }
 
-// Statement
-function bar() return;
+function bar() {} // also returns VOID
+
+function value() {
+    return 0; // an integer (narrowed to byte) is returned
+}
+```
+Functions, as well as different control flow structures, may be declared followed by either blocks or statements. For instance, you can make a compact function in one line for doing simple arithmetic calculations, recursion, et cetera.
+```js
+function block_of_code(n) {
+    if (n == 1) return 1;
+    return n * block_of_code(n - 1);
+}
+
+function one_liner(n) return n == 1 ? 1 : n * one_liner(n - 1);
+```
+Parameters in function signatures should be listed separated by a comma without modifiers.
+```js
+function foo(x, y, z) return;
 ```
 
-### if/else construct
+### Checking Conditions
 ```js
 if (condition1) {
     // ...
@@ -21,16 +38,13 @@ if (condition1) {
 }
 ```
 
-### try/catch construct
-```js
-try {
-    // ...
-} catch (error) {
-    // ...
-}
-```
+### Looping
+The classic for-loops used in most of the C-like languages come with three optional statements in parenthesis:
+- an initialization (some parameter to update during the loop execution);
+- a test condition (typically a boolean expression);
+- an updation statement (for updating the initialized parameter in the first statement).
 
-### for-loops
+Same as in standard C-like languages, test condition is considered `true`, if it's not `false`, obviously, but also if it's not a default value, e.g. `null` for objects or `0` for numbers.
 ```js
 array = new_array("java.lang.String", 10);
 
@@ -40,23 +54,19 @@ for (i = 0; i < length(array); i++) {
     array[i] = "Array Element";
 }
 ```
-
-### while-loops
+While-loops require a test-condition.
 ```js
 while (condition) {
     // ...
 }
 ```
 
-### function value return
+### Error Handling
+The try/catch construct allows you to handle runtime errors, preventing script termination due to uncaught exceptions.
 ```js
-// No value, FlowControl.VOID value is returned
-function foo() {
-    return;
-}
-
-// An integer is returned
-function bar() {
-    return 0;
+try {
+    // ...
+} catch (error) {
+    // ...
 }
 ```
