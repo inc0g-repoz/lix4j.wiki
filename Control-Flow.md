@@ -27,7 +27,7 @@ Parameters in function signatures should be listed separated by a comma without 
 function foo(x, y, z) return;
 ```
 
-### Checking Conditions
+### Conditional Execution
 ```js
 if (condition1) {
     // ...
