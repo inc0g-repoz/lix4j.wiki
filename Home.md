@@ -41,3 +41,7 @@ function different_function() {
     list.forEach(reference);
 }
 ```
+In LIX4J `this` is an unnecessary explicification of something's belonging to the namespace where it's mentioned. It can be replaced by a different namespace.
+```js
+list.forEach(lists::handler);
+```
