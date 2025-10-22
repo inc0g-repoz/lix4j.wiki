@@ -23,12 +23,13 @@ construct (parameter) operand operator operand; // chained expressions
 Most of the things are in many senses same as Java, but the LIX4J language<br>
 – is not object-oriented;<br>
 – doesn't have strict typing and types next to variable declarations in general;<br>
-– uses function references instead of lambda expressions;<br>
+– uses function proxies instead of lambda expressions;<br>
+– supports namespaces and two ways of declaring them;<br>
 – dependencies are included using the keyword "include" followed by a relative filepath;<br>
 – some constructs are missing, e.g. switch/case;<br>
 – static class members can only be reflected.<br>
 
-And here is an example of how function references are used.
+And here is an example of how function proxies are used.
 ```js
 function handler(value) {
     println(value);
@@ -40,8 +41,4 @@ function different_function() {
     reference = this::handler;
     list.forEach(reference);
 }
-```
-In LIX4J `this` is an unnecessary explicification of something's belonging to the namespace where it's mentioned. It can be replaced by a different namespace.
-```js
-list.forEach(lists::handler);
 ```
