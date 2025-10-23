@@ -54,11 +54,17 @@ for (i = 0; i < length(array); i++) {
     array[i] = "Array Element";
 }
 ```
-While-loops require a test-condition.
+While-loops only require a test-condition to check it before executing the code.
 ```js
 while (condition) {
     // ...
 }
+```
+On the contrary, test-conditions may be checked after with do/while-loops.
+```js
+do {
+    // ...
+} while (condition);
 ```
 
 ### Error Handling
