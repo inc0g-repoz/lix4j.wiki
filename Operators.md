@@ -4,6 +4,8 @@ Operator | Type        | Behavior
 \-       | Binary      | Subtracts numbers.
 \*       | Binary      | Multiplies numbers.
 /        | Binary      | Divides numbers.
+==       | Binary      | Compares numbers or pointers equality.
+!=       | Binary      | Compares numbers or pointers equality.
 \>       | Binary      | Compares numbers.
 <        | Binary      | Compares numbers.
 \>=      | Binary      | Compares numbers.
